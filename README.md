@@ -1,9 +1,5 @@
 # AEX: Mulheres no Futuro (EACH-USP)
 
-![Status](https://shields.io)
-![Instituição](https://shields.io)
-![Grupo](https://shields.io)
-
 Projeto de extensão universitária (Atividade de Extensão - AEX) desenvolvido pelo **Grupo de Estudos Hype** na Escola de Artes, Ciências e Humanidades da Universidade de São Paulo (**EACH-USP**), sob orientação do **Prof. Luciano Antonio Digiampietri**.
 
 ---
